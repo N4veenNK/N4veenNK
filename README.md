@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 
 ### ★ WELCOME TO MY LITTLE CORNER OF THE INTERNET ★
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171313,50:bd2038,100:ffe66b&height=160&section=header&text=THE%20MAIN%20CHARACTER&fontSize=32&fontColor=fff4d2&fontAlignY=50&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171313,50:bd2038,100:ffe66b&height=160&section=header&text=THE%20FRE%20AKY&fontSize=32&fontColor=fff4d2&fontAlignY=50&animation=twinkling" width="100%" />
 
 </div>
 

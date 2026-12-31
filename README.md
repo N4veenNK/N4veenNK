@@ -11,26 +11,82 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<h2 align="center"</h2><img src="https://github.com/N4veenNK/N4veenNK/blob/main/assets/hello.gif" width="80px">
 
-<h2 align="center"</h2><img src="https://github.com/N4veenNK/N4veenNK/blob/main/assets/emoji.gif" width="60px">
+<div align="center">
 
-<h2 align="center"</h2><img src="https://github.com/N4veenNK/N4veenNK/blob/main/assets/Animated Text.gif" hight="400px" width="600px"> </h2>                                                                                                
+# 💥 HEY, I'M YOUR NAME! 💥
 
+### ★ WELCOME TO MY LITTLE CORNER OF THE INTERNET ★
 
-[![Naveen's github stats](https://github-readme-stats.vercel.app/api?username=N4veenNK&count_private=true&theme=algolia&show_icons=true&include_all_commits=true&border_radius=18&border_color=f80759&bg_color=1FA2FF,12D8FA,A6FFCB)](https://github.com/N4veenNK)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171313,50:bd2038,100:ffe66b&height=160&section=header&text=THE%20MAIN%20CHARACTER&fontSize=32&fontColor=fff4d2&fontAlignY=50&animation=twinkling" width="100%" />
 
+</div>
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=N4veenNK&layout=compact&theme=midnight-purple&langs_count=10)](https://github.com/N4veenNK/github-readme-stats)
+---
 
+<div align="center">
 
-<table
-  <tr
-    <h3 align="center"> 
-    <td>Hello Visitor 🤗</td>
-    <td><img src="https://profile-counter.glitch.me/N4veenNK/count.svg" alt="vistor count" height="30"/></td>
-   </h3>
-  </tr>
-</table>
+## 🗯️ ISSUE #001 — THE INTRODUCTION
 
-<h2 align="center"</h2> <img src="https://github.com/N4veenNK/N4veenNK/blob/main/assets/love.gif" width="150px"/>
+</div>
+
+> **POW!** Another human has entered the internet.
+>
+> Just someone enjoying life, music, random thoughts,
+> and the beautiful chaos of existing.
+
+---
+
+## 💥 A LITTLE ABOUT ME
+
+- 🎧 Music always on repeat
+- 🌙 Night owl by nature
+- ☕ Powered by caffeine and curiosity
+- 🎨 Appreciator of cool aesthetics
+- 🌀 Professional overthinker
+- ✨ Just here for the vibes
+
+---
+
+<div align="center">
+
+## ⚡ MY CURRENT STATUS
+
+| CATEGORY | STATUS |
+|:---|:---|
+| Brain | Too many tabs open |
+| Music | Always playing |
+| Sleep schedule | Classified |
+| Motivation | Loading... |
+| Vibe | Immaculate |
+
+</div>
+
+---
+
+<div align="center">
+
+## 🎨 THE AESTHETIC
+
+<img src="https://img.shields.io/badge/VIBE-RETRO%20COMIC-bd2038?style=for-the-badge&labelColor=171313" />
+<img src="https://img.shields.io/badge/MOOD-CHAOTIC-ffe66b?style=for-the-badge&labelColor=171313" />
+<img src="https://img.shields.io/badge/STATUS-EXISTING-ffffff?style=for-the-badge&labelColor=171313" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 A RANDOM THOUGHT
+
+*"Not every story needs a plot twist. Sometimes just existing is the adventure."*
+
+<br/>
+
+# ★ TO BE CONTINUED... ★
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffe66b,50:bd2038,100:171313&height=100&section=footer" width="100%" />
+
+</div>
+

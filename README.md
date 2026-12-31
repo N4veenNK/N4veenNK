@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 
 <div align="center">
 
-# 💥 HEY, I'M YOUR NAME! 💥
+# 💥 HEY, I'M The Freaky! 💥
 
 ### ★ WELCOME TO MY LITTLE CORNER OF THE INTERNET ★
 

@@ -17,7 +17,7 @@
 
 </div>
 
-> **POW!** Another human has entered the internet.
+> **POW!** Random Person on the intranet.
 >
 > Just someone enjoying life, music, random thoughts,
 > and the beautiful chaos of existing.
